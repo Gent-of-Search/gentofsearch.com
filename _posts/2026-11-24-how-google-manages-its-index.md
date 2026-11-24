@@ -4,9 +4,13 @@ description: "My SearchNorwichXL 2026 talk on how Google's index works, how page
 date: 2026-11-24
 category: Indexing
 read_time: "12 min read"
+image: /assets/blog/how-google-manages-its-index-share-card.png
+image_width: 2400
+image_height: 1254
+image_alt: "How Google manages its index, my SearchNorwichXL 2026 talk: indexed means eligible, quality comes first, the 130-day rule and the 190-day rule."
 ---
 
-<p>This is my talk from <strong>SearchNorwichXL 2026</strong>, given on 24 September 2026.</p>
+<p>This is my talk from <strong><a href="https://searchnorwich.org/" target="_blank" rel="noopener">SearchNorwichXL 2026</a></strong>, given on 24 September 2026.</p>
 <p>It covers what Google's index really is, how Google measures page quality, and why pages get actively removed from the index. Including the 130-day and 190-day indexing rules.</p>
 <p>You can watch the video, flick through the slides, or read the full transcript below. I've tidied the transcript up so it reads well, but kept it as close to what I said as possible.</p>
 
@@ -51,7 +55,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>What Google's index means <a href="https://youtu.be/8AKDuEPRSJo?t=97" target="_blank" rel="noopener">(1:37)</a></h2>
+<h2>What Google's index means <a href="https://youtu.be/8AKDuEPRSJo?t=92" target="_blank" rel="noopener">(1:32)</a></h2>
 <p>The thing is, it's not just a database. It's a complex, interconnected series of systems that work together to manage that index.</p>
 <p>One key thing about the page indexing report in Google Search Console, which we all interact with, is that its information is pulled from this database.</p>
 <p>But if everything is pulled from a database, and it's all stored in that database, what is the difference between indexed and not indexed? Because for a lot of people, not indexed means it's not stored by Google.</p>
@@ -63,7 +67,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>How the indexing pipeline works <a href="https://youtu.be/8AKDuEPRSJo?t=198" target="_blank" rel="noopener">(3:18)</a></h2>
+<h2>How the indexing pipeline works <a href="https://youtu.be/8AKDuEPRSJo?t=191" target="_blank" rel="noopener">(3:11)</a></h2>
 <p>So Google uses two main indexing processes to deal with this.</p>
 <p>The first is the indexing pipeline. Thanks to Martin, who's sitting at the front here, it's well documented and well known.</p>
 <p>Googlebot fetches and downloads pages from your website and sends them to the indexing pipeline. The pipeline has lots of little microservices. They analyse, annotate and look at your content, store that content in Google's index, and then decide whether it's indexed or not indexed. Is it served to users or not?</p>
@@ -96,7 +100,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>The patterns behind pages that drop <a href="https://youtu.be/8AKDuEPRSJo?t=590" target="_blank" rel="noopener">(9:50)</a></h2>
+<h2>The patterns behind pages that drop <a href="https://youtu.be/8AKDuEPRSJo?t=589" target="_blank" rel="noopener">(9:49)</a></h2>
 <p>When you apply this thinking to the pages you're tracking that are being actively removed, we spotted three patterns. And it isn't just me looking at patents. I actually looked at data.</p>
 <p><strong>Pattern one is historic engagement.</strong> These pages used to get engagement. They used to have some kind of interaction over time, then it dropped off. Eventually there was so little interaction that Google de-indexed them.</p>
 <p><strong>Pattern two is low engagement.</strong> The page appears in search but never really gets many clicks or much engagement. So again, eventually Google de-indexes it.</p>
@@ -105,7 +109,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>Quality thresholds and fluctuations <a href="https://youtu.be/8AKDuEPRSJo?t=658" target="_blank" rel="noopener">(10:58)</a></h2>
+<h2>Quality thresholds and fluctuations <a href="https://youtu.be/8AKDuEPRSJo?t=664" target="_blank" rel="noopener">(11:04)</a></h2>
 <p>So how is it happening? What's it doing? Quality thresholds.</p>
 <p>Gary explained in some late-night tweets that index selection is tightly tied to quality. For a long time, I didn't understand what this meant.</p>
 <p>Then I found a patent that describes how a system like this could work. It's probably not exactly how Google uses it, but it's an interesting look at the direction they might be going in.</p>
@@ -124,7 +128,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>The 130-day rule <a href="https://youtu.be/8AKDuEPRSJo?t=830" target="_blank" rel="noopener">(13:50)</a></h2>
+<h2>The 130-day rule <a href="https://youtu.be/8AKDuEPRSJo?t=828" target="_blank" rel="noopener">(13:48)</a></h2>
 <p>So how do these thresholds manage crawl priority?</p>
 <p>Gary literally says quality affects everything, and we've discussed what quality is. What's interesting is that the quality of a page can take it from URL is unknown to Google all the way through the system to indexed. But it can also reverse. Over time, Google picks up these quality signals and starts dropping pages.</p>
 <p>We know from the antitrust documents that quality and popularity signals are used in crawling and indexing, to decide what gets refreshed and recrawled on a daily basis.</p>
@@ -135,7 +139,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>The 190-day rule <a href="https://youtu.be/8AKDuEPRSJo?t=1018" target="_blank" rel="noopener">(16:58)</a></h2>
+<h2>The 190-day rule <a href="https://youtu.be/8AKDuEPRSJo?t=1016" target="_blank" rel="noopener">(16:56)</a></h2>
 <p>The other cool thing you can do is map what happens to other indexing states over time. It's really cool if you're really geeky.</p>
 <p>Based on last crawl time:</p>
 <ul>
@@ -151,7 +155,7 @@ read_time: "12 min read"
 
 <hr>
 
-<h2>Summary and takeaways <a href="https://youtu.be/8AKDuEPRSJo?t=1077" target="_blank" rel="noopener">(17:57)</a></h2>
+<h2>Summary and takeaways <a href="https://youtu.be/8AKDuEPRSJo?t=1073" target="_blank" rel="noopener">(17:53)</a></h2>
 <p>Let's summarise, because I've got two minutes left.</p>
 <ol>
   <li>The page indexing report shows all the processed content Google has found.</li>
