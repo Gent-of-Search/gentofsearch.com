@@ -311,10 +311,11 @@ service: consultancy
         <h2 style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:clamp(30px,3.6vw,44px); line-height:1.1; letter-spacing:-0.02em; color:#2B3052; margin:0 0 18px;">Interested in working together? <span style="color:#0F7350;">Choose how.</span></h2>
         <p style="color:#5A607F; font-size:17px; line-height:1.6; margin:0;">Every option is with me directly, never a junior. Pick the one that fits the problem you want to solve.</p>
       </div>
-      <div class="gos-g3" style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px; align-items:stretch;">
+      <div id="gos-currency" role="group" aria-label="Currency" style="display:flex; justify-content:center; margin:-20px 0 40px;"><div style="display:inline-flex; gap:4px; padding:4px; border-radius:999px; background:#FFFFFF; border:1px solid #E7E9F0;"><button type="button" data-cur="gbp" aria-pressed="true" style="border:0; cursor:pointer; padding:9px 18px; border-radius:999px; font-family:'Inter Tight',sans-serif; font-weight:600; font-size:14px; background:#0F7350; color:#FFFFFF;">£ GBP</button><button type="button" data-cur="usd" aria-pressed="false" style="border:0; cursor:pointer; padding:9px 18px; border-radius:999px; font-family:'Inter Tight',sans-serif; font-weight:600; font-size:14px; background:transparent; color:#2B3052;">$ USD</button><button type="button" data-cur="eur" aria-pressed="false" style="border:0; cursor:pointer; padding:9px 18px; border-radius:999px; font-family:'Inter Tight',sans-serif; font-weight:600; font-size:14px; background:transparent; color:#2B3052;">€ EUR</button></div></div>
+      <div class="gos-price-grid">
         <div style="position:relative; background:#FFFFFF; border:1px solid #E7E9F0; border-radius:16px; padding:36px 30px 30px; display:flex; flex-direction:column; text-align:left; box-shadow:0 10px 30px -20px rgba(43,48,82,0.25);">
           <div style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:20px; color:#2B3052; margin-bottom:14px;">Power Hour</div>
-          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;">£200</span><span style="font-size:15px; color:#5A607F; margin-left:8px;">/ call + VAT</span></div>
+          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;" data-gbp="£200" data-usd="$250" data-eur="€230">£200</span><span style="font-size:15px; color:#5A607F; margin-left:8px;">/ call<span class="gos-vat"> + VAT</span></span></div>
           <p style="font-size:16px; line-height:1.6; color:#5A607F; margin:0 0 24px;">A one-hour call to get a senior second opinion on a specific SEO or AI search problem.</p>
           <ul style="list-style:none; margin:0 0 28px; padding:0; display:flex; flex-direction:column; gap:14px; flex:1;">
             <li style="display:flex; gap:13px; align-items:flex-start; font-size:16px; line-height:1.55; color:#2B3052;"><span style="flex-shrink:0; width:22px; height:22px; border-radius:50%; background:#E8F5F0; display:grid; place-items:center; margin-top:1px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0F7350" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>60-minute video call with Adam</li>
@@ -326,7 +327,7 @@ service: consultancy
         <div style="position:relative; background:#FFFFFF; border:2px solid #0F7350; border-radius:16px; padding:36px 30px 30px; display:flex; flex-direction:column; text-align:left; box-shadow:0 24px 60px -28px rgba(15,115,80,0.45);">
           <span style="position:absolute; top:-13px; left:50%; transform:translateX(-50%); padding:5px 14px; border-radius:999px; background:#0F7350; color:#FFFFFF; font-family:'Inter Tight',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; white-space:nowrap;">Most popular</span>
           <div style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:20px; color:#2B3052; margin-bottom:14px;">SEO Consultant</div>
-          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-size:15px; font-weight:500; color:#5A607F; margin-right:6px;">From</span><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;">£800</span><span style="font-size:15px; color:#5A607F; margin-left:8px;">/ day + VAT</span></div>
+          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-size:15px; font-weight:500; color:#5A607F; margin-right:6px;">From</span><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;" data-gbp="£800" data-usd="$1,000" data-eur="€950">£800</span><span style="font-size:15px; color:#5A607F; margin-left:8px;">/ day<span class="gos-vat"> + VAT</span></span></div>
           <p style="font-size:16px; line-height:1.6; color:#5A607F; margin:0 0 24px;">Senior SEO consultancy, booked by the day, for audits, strategy or hands-on work with your team.</p>
           <ul style="list-style:none; margin:0 0 28px; padding:0; display:flex; flex-direction:column; gap:14px; flex:1;">
             <li style="display:flex; gap:13px; align-items:flex-start; font-size:16px; line-height:1.55; color:#2B3052;"><span style="flex-shrink:0; width:22px; height:22px; border-radius:50%; background:#E8F5F0; display:grid; place-items:center; margin-top:1px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0F7350" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Book single days or a set number of days a month</li>
@@ -337,7 +338,7 @@ service: consultancy
         </div>
         <div style="position:relative; background:#FFFFFF; border:1px solid #E7E9F0; border-radius:16px; padding:36px 30px 30px; display:flex; flex-direction:column; text-align:left; box-shadow:0 10px 30px -20px rgba(43,48,82,0.25);">
           <div style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:20px; color:#2B3052; margin-bottom:14px;">SEO Training</div>
-          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-size:15px; font-weight:500; color:#5A607F; margin-right:6px;">From</span><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;">£2,000</span><span style="font-size:15px; color:#5A607F; margin-left:8px;">+ VAT</span></div>
+          <div style="display:flex; align-items:baseline; flex-wrap:wrap; margin-bottom:14px;"><span style="font-size:15px; font-weight:500; color:#5A607F; margin-right:6px;">From</span><span style="font-family:'Inter Tight',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; color:#0F7350; line-height:1;" data-gbp="£2,000" data-usd="$2,500" data-eur="€2,300">£2,000</span><span style="font-size:15px; color:#5A607F; margin-left:8px;"><span class="gos-vat">+ VAT</span></span></div>
           <p style="font-size:16px; line-height:1.6; color:#5A607F; margin:0 0 24px;">Practical SEO training that leaves your team more capable, not dependent on an agency.</p>
           <ul style="list-style:none; margin:0 0 28px; padding:0; display:flex; flex-direction:column; gap:14px; flex:1;">
             <li style="display:flex; gap:13px; align-items:flex-start; font-size:16px; line-height:1.55; color:#2B3052;"><span style="flex-shrink:0; width:22px; height:22px; border-radius:50%; background:#E8F5F0; display:grid; place-items:center; margin-top:1px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0F7350" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Tailored to your site, your stack and your team</li>
@@ -348,6 +349,18 @@ service: consultancy
         </div>
       </div>
       <p style="text-align:center; color:#5A607F; font-size:16px; margin:36px auto 0;">Not sure which fits? <a href="{{ '/contact/' | relative_url }}" style="color:#0F7350; font-weight:600; text-decoration:none;">Book a Free Consultation &rarr;</a></p>
+      <script>
+      (function(){
+        var wrap=document.getElementById('gos-currency'); if(!wrap) return;
+        var btns=wrap.querySelectorAll('button');
+        function set(c){
+          document.querySelectorAll('#pricing [data-gbp]').forEach(function(el){ el.textContent=el.getAttribute('data-'+c); });
+          document.querySelectorAll('#pricing .gos-vat').forEach(function(el){ el.style.display=c==='gbp'?'':'none'; });
+          btns.forEach(function(b){ var on=b.getAttribute('data-cur')===c; b.setAttribute('aria-pressed',on); b.style.background=on?'#0F7350':'transparent'; b.style.color=on?'#FFFFFF':'#2B3052'; });
+        }
+        btns.forEach(function(b){ b.addEventListener('click',function(){ set(b.getAttribute('data-cur')); }); });
+      })();
+      </script>
     </div>
   </section>
 

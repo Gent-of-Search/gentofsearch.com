@@ -327,3 +327,9 @@ img { max-width: 100%; }
 .article blockquote.takeaway li { margin:0 0 10px; }
 .article blockquote.takeaway li:last-child { margin-bottom:0; }
 .article figure.embed iframe { display:block; width:100%; aspect-ratio:16 / 9; height:auto; border:0; border-radius:12px; background:#000; box-shadow:0 5px 40px rgba(0,0,0,0.12); }
+
+/* Consultancy pricing tiers: 3 across on desktop, one centred column below 960px */
+.gos-price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+@media (max-width: 959px) {
+  .gos-price-grid { grid-template-columns: 1fr; gap: 32px; max-width: 440px; margin: 0 auto; }
+}
