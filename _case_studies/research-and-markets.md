@@ -20,7 +20,8 @@ stats:
     label: "SEO visibility"
 testimonial:
   name: Cormac Smith
-  role: Business Analyst, Research and Markets
+  role: Senior Analyst, Research and Markets
+  avatar: /testimonial-avatars/research-and-markets.webp
   initials: CS
   quote:
     - "In a short period of time working with Adam has resulted in significant growth of our organic traffic and revenue as well as our team's understanding of technical SEO. We look forward to working with him again."
