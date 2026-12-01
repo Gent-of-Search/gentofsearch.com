@@ -59,12 +59,14 @@ service: strategy
 
   <!-- ===================== TESTIMONIAL ===================== -->
   <div style="background:#2B3052; padding:48px 0;">
-    <div style="width:min(1180px,100% - 48px); margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:22px; text-align:center;">
-      <p style="font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:clamp(19px,2.1vw,24px); font-weight:400; color:#FFFFFF; max-width:880px; margin:0; line-height:1.6;">&ldquo;Adam is one of the best technical SEOs I've ever worked with.&rdquo;</p>
-      <div style="display:inline-flex; align-items:center; gap:14px;">
-        <img src="{{ '/testimonial-avatars/stephen-kenwright.webp' | relative_url }}" alt="Stephen Kenwright" style="width:56px; height:56px; border-radius:50%; object-fit:cover; flex-shrink:0; border:2px solid rgba(255,255,255,0.12);">
-        <span style="color:#FFFFFF; font-size:17px; font-weight:500;">Stephen Kenwright</span>
-        <span style="color:#FFC857; letter-spacing:2px; font-size:17px;">★★★★★</span>
+    <div class="gos-quote-bar" style="width:min(900px,100% - 48px); margin:0 auto; display:flex; align-items:center; justify-content:center; gap:28px;">
+      <img src="{{ '/testimonial-avatars/stephen-kenwright.webp' | relative_url }}" alt="Stephen Kenwright" style="width:76px; height:76px; border-radius:50%; object-fit:cover; flex-shrink:0; border:3px solid rgba(255,255,255,0.14);">
+      <div class="gos-quote-body" style="text-align:left;">
+        <p style="font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:clamp(19px,2.1vw,24px); font-weight:400; color:#FFFFFF; margin:0 0 12px; line-height:1.5;">&ldquo;Adam is one of the best technical SEOs I've ever worked with.&rdquo;</p>
+        <div class="gos-quote-meta" style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+          <span style="color:#FFFFFF; font-size:17px; font-weight:500;">Stephen Kenwright</span>
+          <span style="color:#FFC857; letter-spacing:2px; font-size:17px;">★★★★★</span>
+        </div>
       </div>
     </div>
   </div>

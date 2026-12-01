@@ -333,3 +333,10 @@ img { max-width: 100%; }
 @media (max-width: 959px) {
   .gos-price-grid { grid-template-columns: 1fr; gap: 32px; max-width: 440px; margin: 0 auto; }
 }
+
+/* Navy testimonial quote bar: photo left, quote right; stacks on small screens */
+@media (max-width: 640px) {
+  .gos-quote-bar { flex-direction: column; gap: 18px !important; }
+  .gos-quote-body { text-align: center !important; }
+  .gos-quote-meta { justify-content: center; }
+}
